@@ -28,8 +28,8 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@lemmini/config": "workspace:*",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.10",
     "pagefind": "^1.6.0",
-    "typescript": "^5.9.3"
+    "typescript": "^7.0.2"
   }
 }
